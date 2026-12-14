@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local config
+.env
+.env.*
+
+# Office / OS temporary files
+~$*
+~*.tmp
+.DS_Store
+Thumbs.db
